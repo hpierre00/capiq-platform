@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Helvetica,Arial,sans-serif">
+<rect width="1280" height="720" fill="#f8fafc"/>
+<g fill="#0f2240" font-size="68" font-weight="700"><text x="80" y="220">Apartment Loan</text><text x="80" y="300">Refinance Gaps</text><text x="80" y="380">Are Widening</text></g>
+<g fill="#0e7490" font-size="30"><text x="82" y="470">Apartment delinquency is rising and</text><text x="82" y="512">some maturing debt needs fresh equity</text></g>
+<g fill="#0f2240"><rect x="650" y="420" width="70" height="300"/><rect x="820" y="380" width="66" height="340"/><rect x="890" y="240" width="110" height="480"/><rect x="1080" y="270" width="96" height="450"/></g>
+<g fill="#0e7490"><rect x="724" y="300" width="92" height="420"/><rect x="1004" y="340" width="72" height="380"/><rect x="1180" y="390" width="100" height="330"/></g>
+<path d="M665 470L740 435L840 440L930 360L1020 320L1100 280L1195 205" fill="none" stroke="#0891b2" stroke-width="8"/>
+<circle cx="1195" cy="205" r="12" fill="#0891b2"/>
+</svg>
